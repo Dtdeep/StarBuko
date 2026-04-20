@@ -254,6 +254,19 @@ namespace StarBuko
                     string changeText = changePriceNumber.Text;
                     MessageBox.Show($"Transaction saved successfully!\n\nCashier: {currentUser.FullName}\nTotal: ₱{totalAmount:F2}\nChange: {changeText}",
                         "Transaction Complete", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                    try
+                    {
+                        using (var receiptPreview = new ReceiptPreviewForm())
+                        {
+                            receiptPreview.ShowDialog(this);
+                        }
+                    }
+                    catch (Exception previewEx)
+                    {
+                        MessageBox.Show($"Receipt preview could not be opened: {previewEx.Message}", "Receipt Preview", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    }
+
                     return true;
                 }
 

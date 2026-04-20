@@ -90,7 +90,7 @@
           "lib/netstandard1.0/_._": {}
         }
       },
-      "Microsoft.ReportingServices.ReportViewerControl.WebForms/150.1652.0": {
+      "Microsoft.ReportingServices.ReportViewerControl.Winforms/150.1652.0": {
         "type": "package",
         "dependencies": {
           "Microsoft.SqlServer.Types": "14.0.0"
@@ -100,16 +100,14 @@
           "lib/net40/Microsoft.ReportViewer.DataVisualization.dll": {},
           "lib/net40/Microsoft.ReportViewer.Design.dll": {},
           "lib/net40/Microsoft.ReportViewer.ProcessingObjectModel.dll": {},
-          "lib/net40/Microsoft.ReportViewer.WebDesign.dll": {},
-          "lib/net40/Microsoft.ReportViewer.WebForms.dll": {}
+          "lib/net40/Microsoft.ReportViewer.WinForms.dll": {}
         },
         "runtime": {
           "lib/net40/Microsoft.ReportViewer.Common.dll": {},
           "lib/net40/Microsoft.ReportViewer.DataVisualization.dll": {},
           "lib/net40/Microsoft.ReportViewer.Design.dll": {},
           "lib/net40/Microsoft.ReportViewer.ProcessingObjectModel.dll": {},
-          "lib/net40/Microsoft.ReportViewer.WebDesign.dll": {},
-          "lib/net40/Microsoft.ReportViewer.WebForms.dll": {}
+          "lib/net40/Microsoft.ReportViewer.WinForms.dll": {}
         },
         "resource": {
           "lib/net40/de/Microsoft.ReportViewer.Common.resources.dll": {
@@ -119,12 +117,6 @@
             "locale": "de"
           },
           "lib/net40/de/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net40/de/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net40/de/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "de"
           },
           "lib/net40/de/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -139,12 +131,6 @@
           "lib/net40/es/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "es"
           },
-          "lib/net40/es/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net40/es/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "es"
-          },
           "lib/net40/es/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "es"
           },
@@ -155,12 +141,6 @@
             "locale": "fr"
           },
           "lib/net40/fr/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net40/fr/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net40/fr/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "fr"
           },
           "lib/net40/fr/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -175,12 +155,6 @@
           "lib/net40/it/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "it"
           },
-          "lib/net40/it/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net40/it/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "it"
-          },
           "lib/net40/it/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "it"
           },
@@ -191,12 +165,6 @@
             "locale": "ja"
           },
           "lib/net40/ja/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net40/ja/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net40/ja/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "ja"
           },
           "lib/net40/ja/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -211,12 +179,6 @@
           "lib/net40/ko/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "ko"
           },
-          "lib/net40/ko/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net40/ko/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "ko"
-          },
           "lib/net40/ko/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "ko"
           },
@@ -227,12 +189,6 @@
             "locale": "pt"
           },
           "lib/net40/pt/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "pt"
-          },
-          "lib/net40/pt/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "pt"
-          },
-          "lib/net40/pt/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "pt"
           },
           "lib/net40/pt/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -247,12 +203,6 @@
           "lib/net40/ru/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "ru"
           },
-          "lib/net40/ru/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net40/ru/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "ru"
-          },
           "lib/net40/ru/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "ru"
           },
@@ -265,12 +215,6 @@
           "lib/net40/zh-CHS/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "zh-CHS"
           },
-          "lib/net40/zh-CHS/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "zh-CHS"
-          },
-          "lib/net40/zh-CHS/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "zh-CHS"
-          },
           "lib/net40/zh-CHS/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "zh-CHS"
           },
@@ -281,12 +225,6 @@
             "locale": "zh-CHT"
           },
           "lib/net40/zh-CHT/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "zh-CHT"
-          },
-          "lib/net40/zh-CHT/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "zh-CHT"
-          },
-          "lib/net40/zh-CHT/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "zh-CHT"
           },
           "lib/net40/zh-CHT/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -890,14 +828,13 @@
         "runtime.json"
       ]
     },
-    "Microsoft.ReportingServices.ReportViewerControl.WebForms/150.1652.0": {
-      "sha512": "Y0gZS3o9Y2HvTV/XjZ06kJ4PJxmlb7CE9jPgwtSMvGUkIF9NK8JBRUsEMSHgrXQaKXu4LtVL1HkcyGFebaVjnA==",
+    "Microsoft.ReportingServices.ReportViewerControl.Winforms/150.1652.0": {
+      "sha512": "635TIM0OY7vreXBj5xTx2bV+lnMgCaKcPT+UzRghF7HGVVwfKfZD5Bv7Kcj/3rzVe96POj5h9YT5IYqXGLu7vA==",
       "type": "package",
-      "path": "microsoft.reportingservices.reportviewercontrol.webforms/150.1652.0",
+      "path": "microsoft.reportingservices.reportviewercontrol.winforms/150.1652.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
-        "content/web.config.install.xdt",
         "lib/net40/Microsoft.ReportViewer.Common.dll",
         "lib/net40/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/Microsoft.ReportViewer.DataVisualization.dll",
@@ -905,76 +842,52 @@
         "lib/net40/Microsoft.ReportViewer.Design.dll",
         "lib/net40/Microsoft.ReportViewer.Design.resources.dll",
         "lib/net40/Microsoft.ReportViewer.ProcessingObjectModel.dll",
-        "lib/net40/Microsoft.ReportViewer.WebDesign.dll",
-        "lib/net40/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/Microsoft.ReportViewer.WebForms.dll",
-        "lib/net40/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/Microsoft.ReportViewer.WinForms.dll",
         "lib/net40/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/de/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/de/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/de/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/de/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/de/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/de/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/es/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/es/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/es/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/es/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/es/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/es/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/fr/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/fr/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/fr/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/fr/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/fr/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/fr/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/it/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/it/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/it/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/it/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/it/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/it/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/ja/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/ja/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/ja/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/ja/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/ja/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/ja/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/ko/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/ko/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/ko/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/ko/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/ko/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/ko/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/pt/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/pt/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/pt/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/pt/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/pt/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/pt/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/ru/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/ru/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/ru/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/ru/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/ru/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/ru/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/zh-CHS/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/zh-CHS/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/zh-CHS/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/zh-CHS/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/zh-CHS/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/zh-CHS/Microsoft.ReportViewer.WinForms.resources.dll",
         "lib/net40/zh-CHT/Microsoft.ReportViewer.Common.resources.dll",
         "lib/net40/zh-CHT/Microsoft.ReportViewer.DataVisualization.resources.dll",
         "lib/net40/zh-CHT/Microsoft.ReportViewer.Design.resources.dll",
-        "lib/net40/zh-CHT/Microsoft.ReportViewer.WebDesign.resources.dll",
-        "lib/net40/zh-CHT/Microsoft.ReportViewer.WebForms.resources.dll",
         "lib/net40/zh-CHT/Microsoft.ReportViewer.WinForms.resources.dll",
         "license/License_ReportViewer.rtf",
         "license/ThirdPartyNotices_ReportViewer.txt",
-        "microsoft.reportingservices.reportviewercontrol.webforms.150.1652.0.nupkg.sha512",
-        "microsoft.reportingservices.reportviewercontrol.webforms.nuspec"
+        "microsoft.reportingservices.reportviewercontrol.winforms.150.1652.0.nupkg.sha512",
+        "microsoft.reportingservices.reportviewercontrol.winforms.nuspec"
       ]
     },
     "Microsoft.SqlServer.Types/14.0.314.76": {
@@ -2104,7 +2017,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0-windows7.0": [
-      "Microsoft.ReportingServices.ReportViewerControl.WebForms >= 150.1652.0",
+      "Microsoft.ReportingServices.ReportViewerControl.Winforms >= 150.1652.0",
       "MySql.Data >= 8.3.0"
     ]
   },
@@ -2159,7 +2072,7 @@
       "net8.0-windows7.0": {
         "targetAlias": "net8.0-windows",
         "dependencies": {
-          "Microsoft.ReportingServices.ReportViewerControl.WebForms": {
+          "Microsoft.ReportingServices.ReportViewerControl.Winforms": {
             "target": "Package",
             "version": "[150.1652.0, )"
           },
@@ -2214,7 +2127,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Microsoft.ReportingServices.ReportViewerControl.WebForms 150.1652.0 depends on Microsoft.SqlServer.Types (>= 14.0.0) but Microsoft.SqlServer.Types 14.0.0 was not found. Microsoft.SqlServer.Types 14.0.314.76 was resolved instead.",
+      "message": "Microsoft.ReportingServices.ReportViewerControl.Winforms 150.1652.0 depends on Microsoft.SqlServer.Types (>= 14.0.0) but Microsoft.SqlServer.Types 14.0.0 was not found. Microsoft.SqlServer.Types 14.0.314.76 was resolved instead.",
       "libraryId": "Microsoft.SqlServer.Types",
       "targetGraphs": [
         "net8.0-windows7.0"
@@ -2224,8 +2137,8 @@
       "code": "NU1701",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Package 'Microsoft.ReportingServices.ReportViewerControl.WebForms 150.1652.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
-      "libraryId": "Microsoft.ReportingServices.ReportViewerControl.WebForms",
+      "message": "Package 'Microsoft.ReportingServices.ReportViewerControl.Winforms 150.1652.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "libraryId": "Microsoft.ReportingServices.ReportViewerControl.Winforms",
       "targetGraphs": [
         "net8.0-windows7.0"
       ]

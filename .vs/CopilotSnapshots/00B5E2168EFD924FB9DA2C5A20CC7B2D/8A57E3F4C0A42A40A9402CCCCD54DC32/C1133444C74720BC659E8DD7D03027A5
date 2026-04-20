@@ -1,0 +1,89 @@
+﻿using Microsoft.Reporting.WinForms;
+using System;
+using System.IO;
+using System.Text;
+using System.Windows.Forms;
+
+namespace StarBuko
+{
+    public class ReceiptPreviewForm : Form
+    {
+        private readonly ReportViewer reportViewer;
+
+        public ReceiptPreviewForm()
+        {
+            Text = "Transaction Receipt";
+            StartPosition = FormStartPosition.CenterParent;
+            Width = 900;
+            Height = 700;
+
+            reportViewer = new ReportViewer
+            {
+                Dock = DockStyle.Fill,
+                ProcessingMode = ProcessingMode.Local
+            };
+
+            Controls.Add(reportViewer);
+        }
+
+        protected override void OnLoad(EventArgs e)
+        {
+            base.OnLoad(e);
+
+            const string blankReceiptRdlc = """
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources />
+  <Body>
+    <ReportItems>
+      <Textbox Name="BlankTextBox">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>=""</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>BlankTextBox</rd:DefaultName>
+        <Top>0in</Top>
+        <Left>0in</Left>
+        <Height>0.2in</Height>
+        <Width>6.5in</Width>
+        <Style />
+      </Textbox>
+    </ReportItems>
+    <Height>9in</Height>
+    <Style />
+  </Body>
+  <Width>6.5in</Width>
+  <Page>
+    <PageHeight>11in</PageHeight>
+    <PageWidth>8.5in</PageWidth>
+    <LeftMargin>0.5in</LeftMargin>
+    <RightMargin>0.5in</RightMargin>
+    <TopMargin>0.5in</TopMargin>
+    <BottomMargin>0.5in</BottomMargin>
+    <Style />
+  </Page>
+  <Language>en-US</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>8cce923a-3fbc-4d94-90cc-03112f7cbf9b</rd:ReportID>
+</Report>
+""";
+
+            using var stream = new MemoryStream(Encoding.UTF8.GetBytes(blankReceiptRdlc));
+            reportViewer.LocalReport.LoadReportDefinition(stream);
+            reportViewer.SetDisplayMode(DisplayMode.PrintLayout);
+            reportViewer.ZoomMode = ZoomMode.PageWidth;
+            reportViewer.RefreshReport();
+        }
+    }
+}

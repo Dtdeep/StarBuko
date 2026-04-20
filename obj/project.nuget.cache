@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "2mjT5epWKaI=",
+  "dgSpecHash": "GvRD1W0vxZc=",
   "success": true,
   "projectFilePath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
   "expectedPackageFiles": [
@@ -11,7 +11,7 @@
     "C:\\Users\\dumag\\.nuget\\packages\\k4os.hash.xxhash\\1.0.8\\k4os.hash.xxhash.1.0.8.nupkg.sha512",
     "C:\\Users\\dumag\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
     "C:\\Users\\dumag\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",
-    "C:\\Users\\dumag\\.nuget\\packages\\microsoft.reportingservices.reportviewercontrol.webforms\\150.1652.0\\microsoft.reportingservices.reportviewercontrol.webforms.150.1652.0.nupkg.sha512",
+    "C:\\Users\\dumag\\.nuget\\packages\\microsoft.reportingservices.reportviewercontrol.winforms\\150.1652.0\\microsoft.reportingservices.reportviewercontrol.winforms.150.1652.0.nupkg.sha512",
     "C:\\Users\\dumag\\.nuget\\packages\\microsoft.sqlserver.types\\14.0.314.76\\microsoft.sqlserver.types.14.0.314.76.nupkg.sha512",
     "C:\\Users\\dumag\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
     "C:\\Users\\dumag\\.nuget\\packages\\mysql.data\\8.3.0\\mysql.data.8.3.0.nupkg.sha512",
@@ -47,7 +47,7 @@
     {
       "code": "NU1603",
       "level": "Warning",
-      "message": "Microsoft.ReportingServices.ReportViewerControl.WebForms 150.1652.0 depends on Microsoft.SqlServer.Types (>= 14.0.0) but Microsoft.SqlServer.Types 14.0.0 was not found. Microsoft.SqlServer.Types 14.0.314.76 was resolved instead.",
+      "message": "Microsoft.ReportingServices.ReportViewerControl.Winforms 150.1652.0 depends on Microsoft.SqlServer.Types (>= 14.0.0) but Microsoft.SqlServer.Types 14.0.0 was not found. Microsoft.SqlServer.Types 14.0.314.76 was resolved instead.",
       "projectPath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
       "warningLevel": 1,
       "filePath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
@@ -59,11 +59,11 @@
     {
       "code": "NU1701",
       "level": "Warning",
-      "message": "Package 'Microsoft.ReportingServices.ReportViewerControl.WebForms 150.1652.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "message": "Package 'Microsoft.ReportingServices.ReportViewerControl.Winforms 150.1652.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
       "projectPath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
       "warningLevel": 1,
       "filePath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
-      "libraryId": "Microsoft.ReportingServices.ReportViewerControl.WebForms",
+      "libraryId": "Microsoft.ReportingServices.ReportViewerControl.Winforms",
       "targetGraphs": [
         "net8.0-windows7.0"
       ]

@@ -8,7 +8,7 @@
     ".NETCoreApp,Version=v8.0": {
       "StarBuko/1.0.0": {
         "dependencies": {
-          "Microsoft.ReportingServices.ReportViewerControl.WebForms": "150.1652.0",
+          "Microsoft.ReportingServices.ReportViewerControl.Winforms": "150.1652.0",
           "MySql.Data": "8.3.0"
         },
         "runtime": {
@@ -60,7 +60,7 @@
           }
         }
       },
-      "Microsoft.ReportingServices.ReportViewerControl.WebForms/150.1652.0": {
+      "Microsoft.ReportingServices.ReportViewerControl.Winforms/150.1652.0": {
         "dependencies": {
           "Microsoft.SqlServer.Types": "14.0.314.76"
         },
@@ -81,11 +81,7 @@
             "assemblyVersion": "15.0.0.0",
             "fileVersion": "15.0.1652.0"
           },
-          "lib/net40/Microsoft.ReportViewer.WebDesign.dll": {
-            "assemblyVersion": "15.0.0.0",
-            "fileVersion": "15.0.1652.0"
-          },
-          "lib/net40/Microsoft.ReportViewer.WebForms.dll": {
+          "lib/net40/Microsoft.ReportViewer.WinForms.dll": {
             "assemblyVersion": "15.0.0.0",
             "fileVersion": "15.0.1652.0"
           }
@@ -100,12 +96,6 @@
           "lib/net40/de/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "de"
           },
-          "lib/net40/de/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "de"
-          },
-          "lib/net40/de/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "de"
-          },
           "lib/net40/de/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "de"
           },
@@ -116,12 +106,6 @@
             "locale": "es"
           },
           "lib/net40/es/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net40/es/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "es"
-          },
-          "lib/net40/es/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "es"
           },
           "lib/net40/es/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -136,12 +120,6 @@
           "lib/net40/fr/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "fr"
           },
-          "lib/net40/fr/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "fr"
-          },
-          "lib/net40/fr/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "fr"
-          },
           "lib/net40/fr/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "fr"
           },
@@ -152,12 +130,6 @@
             "locale": "it"
           },
           "lib/net40/it/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net40/it/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "it"
-          },
-          "lib/net40/it/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "it"
           },
           "lib/net40/it/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -172,12 +144,6 @@
           "lib/net40/ja/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "ja"
           },
-          "lib/net40/ja/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ja"
-          },
-          "lib/net40/ja/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "ja"
-          },
           "lib/net40/ja/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "ja"
           },
@@ -188,12 +154,6 @@
             "locale": "ko"
           },
           "lib/net40/ko/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net40/ko/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ko"
-          },
-          "lib/net40/ko/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "ko"
           },
           "lib/net40/ko/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -208,12 +168,6 @@
           "lib/net40/pt/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "pt"
           },
-          "lib/net40/pt/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "pt"
-          },
-          "lib/net40/pt/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "pt"
-          },
           "lib/net40/pt/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "pt"
           },
@@ -224,12 +178,6 @@
             "locale": "ru"
           },
           "lib/net40/ru/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net40/ru/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "ru"
-          },
-          "lib/net40/ru/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "ru"
           },
           "lib/net40/ru/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -244,12 +192,6 @@
           "lib/net40/zh-CHS/Microsoft.ReportViewer.Design.resources.dll": {
             "locale": "zh-CHS"
           },
-          "lib/net40/zh-CHS/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "zh-CHS"
-          },
-          "lib/net40/zh-CHS/Microsoft.ReportViewer.WebForms.resources.dll": {
-            "locale": "zh-CHS"
-          },
           "lib/net40/zh-CHS/Microsoft.ReportViewer.WinForms.resources.dll": {
             "locale": "zh-CHS"
           },
@@ -260,12 +202,6 @@
             "locale": "zh-CHT"
           },
           "lib/net40/zh-CHT/Microsoft.ReportViewer.Design.resources.dll": {
-            "locale": "zh-CHT"
-          },
-          "lib/net40/zh-CHT/Microsoft.ReportViewer.WebDesign.resources.dll": {
-            "locale": "zh-CHT"
-          },
-          "lib/net40/zh-CHT/Microsoft.ReportViewer.WebForms.resources.dll": {
             "locale": "zh-CHT"
           },
           "lib/net40/zh-CHT/Microsoft.ReportViewer.WinForms.resources.dll": {
@@ -381,12 +317,12 @@
       "path": "k4os.hash.xxhash/1.0.8",
       "hashPath": "k4os.hash.xxhash.1.0.8.nupkg.sha512"
     },
-    "Microsoft.ReportingServices.ReportViewerControl.WebForms/150.1652.0": {
+    "Microsoft.ReportingServices.ReportViewerControl.Winforms/150.1652.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Y0gZS3o9Y2HvTV/XjZ06kJ4PJxmlb7CE9jPgwtSMvGUkIF9NK8JBRUsEMSHgrXQaKXu4LtVL1HkcyGFebaVjnA==",
-      "path": "microsoft.reportingservices.reportviewercontrol.webforms/150.1652.0",
-      "hashPath": "microsoft.reportingservices.reportviewercontrol.webforms.150.1652.0.nupkg.sha512"
+      "sha512": "sha512-635TIM0OY7vreXBj5xTx2bV+lnMgCaKcPT+UzRghF7HGVVwfKfZD5Bv7Kcj/3rzVe96POj5h9YT5IYqXGLu7vA==",
+      "path": "microsoft.reportingservices.reportviewercontrol.winforms/150.1652.0",
+      "hashPath": "microsoft.reportingservices.reportviewercontrol.winforms.150.1652.0.nupkg.sha512"
     },
     "Microsoft.SqlServer.Types/14.0.314.76": {
       "type": "package",

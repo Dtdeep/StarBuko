@@ -1,0 +1,37 @@
+﻿using Microsoft.Reporting.WinForms;
+using System;
+using System.Windows.Forms;
+
+namespace StarBuko
+{
+    public class ReceiptPreviewForm : Form
+    {
+        private readonly ReportViewer reportViewer;
+
+        public ReceiptPreviewForm()
+        {
+            Text = "Transaction Receipt";
+            StartPosition = FormStartPosition.CenterParent;
+            Width = 900;
+            Height = 700;
+
+            reportViewer = new ReportViewer
+            {
+                Dock = DockStyle.Fill,
+                ProcessingMode = ProcessingMode.Local
+            };
+
+            Controls.Add(reportViewer);
+        }
+
+        protected override void OnLoad(EventArgs e)
+        {
+            base.OnLoad(e);
+
+            reportViewer.LocalReport.ReportEmbeddedResource = "StarBuko.Reports.TransactionReceipt.rdlc";
+            reportViewer.SetDisplayMode(DisplayMode.PrintLayout);
+            reportViewer.ZoomMode = ZoomMode.PageWidth;
+            reportViewer.RefreshReport();
+        }
+    }
+}
