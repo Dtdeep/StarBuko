@@ -1,0 +1,43 @@
+﻿namespace StarBuko
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+            LoadProductImages();
+        }
+
+        private void LoadProductImages()
+        {
+            try
+            {
+                string basePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "..", "images");
+                string basePathNormalized = Path.GetFullPath(basePath);
+
+                customControl11.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "dragon_drink.jpeg"));
+                customControl12.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "matcha_latte.jpeg"));
+                customControl13.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "pink_drink.jpeg"));
+                customControl14.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "strawberry_acai.jpeg"));
+                customControl15.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "xoxo_frappucino.jpeg"));
+                customControl16.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "dragon_drink.jpeg"));
+                customControl17.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "matcha_latte.jpeg"));
+                customControl18.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "pink_drink.jpeg"));
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error loading images: {ex.Message}\n\nBase path: {Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "..", "images"))}");
+            }
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+    }
+}

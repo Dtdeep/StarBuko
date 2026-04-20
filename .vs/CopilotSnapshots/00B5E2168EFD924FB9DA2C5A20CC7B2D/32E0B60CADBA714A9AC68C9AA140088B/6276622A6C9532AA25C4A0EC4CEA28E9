@@ -1,0 +1,192 @@
+﻿namespace StarBuko
+{
+    partial class AddProductForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.titleLabel = new System.Windows.Forms.Label();
+            this.productNameLabel = new System.Windows.Forms.Label();
+            this.productNameInput = new System.Windows.Forms.TextBox();
+            this.productPriceLabel = new System.Windows.Forms.Label();
+            this.productPriceInput = new System.Windows.Forms.TextBox();
+            this.imageLabel = new System.Windows.Forms.Label();
+            this.browseImageButton = new System.Windows.Forms.Button();
+            this.imagePreviewBox = new System.Windows.Forms.PictureBox();
+            this.imagePathLabel = new System.Windows.Forms.Label();
+            this.saveButton = new System.Windows.Forms.Button();
+            this.cancelButton = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)this.imagePreviewBox).BeginInit();
+            this.SuspendLayout();
+
+            // Title Label
+            this.titleLabel.AutoSize = true;
+            this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.titleLabel.Location = new System.Drawing.Point(20, 20);
+            this.titleLabel.Name = "titleLabel";
+            this.titleLabel.Size = new System.Drawing.Size(200, 40);
+            this.titleLabel.TabIndex = 0;
+            this.titleLabel.Text = "Add New Product";
+
+            // Product Name Label
+            this.productNameLabel.AutoSize = true;
+            this.productNameLabel.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.productNameLabel.Location = new System.Drawing.Point(20, 80);
+            this.productNameLabel.Name = "productNameLabel";
+            this.productNameLabel.Size = new System.Drawing.Size(120, 25);
+            this.productNameLabel.TabIndex = 1;
+            this.productNameLabel.Text = "Product Name:";
+
+            // Product Name Input
+            this.productNameInput.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.productNameInput.Location = new System.Drawing.Point(20, 110);
+            this.productNameInput.Name = "productNameInput";
+            this.productNameInput.Size = new System.Drawing.Size(350, 35);
+            this.productNameInput.TabIndex = 2;
+
+            // Product Price Label
+            this.productPriceLabel.AutoSize = true;
+            this.productPriceLabel.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.productPriceLabel.Location = new System.Drawing.Point(20, 160);
+            this.productPriceLabel.Name = "productPriceLabel";
+            this.productPriceLabel.Size = new System.Drawing.Size(120, 25);
+            this.productPriceLabel.TabIndex = 3;
+            this.productPriceLabel.Text = "Product Price:";
+
+            // Product Price Input
+            this.productPriceInput.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.productPriceInput.Location = new System.Drawing.Point(20, 190);
+            this.productPriceInput.Name = "productPriceInput";
+            this.productPriceInput.Size = new System.Drawing.Size(350, 35);
+            this.productPriceInput.TabIndex = 4;
+
+            // Image Label
+            this.imageLabel.AutoSize = true;
+            this.imageLabel.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.imageLabel.Location = new System.Drawing.Point(20, 240);
+            this.imageLabel.Name = "imageLabel";
+            this.imageLabel.Size = new System.Drawing.Size(120, 25);
+            this.imageLabel.TabIndex = 5;
+            this.imageLabel.Text = "Product Image:";
+
+            // Browse Image Button
+            this.browseImageButton.BackColor = System.Drawing.Color.FromArgb(3, 53, 44);
+            this.browseImageButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.browseImageButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.browseImageButton.ForeColor = System.Drawing.Color.White;
+            this.browseImageButton.Location = new System.Drawing.Point(20, 270);
+            this.browseImageButton.Name = "browseImageButton";
+            this.browseImageButton.Size = new System.Drawing.Size(140, 40);
+            this.browseImageButton.TabIndex = 6;
+            this.browseImageButton.Text = "Browse Image";
+            this.browseImageButton.UseVisualStyleBackColor = false;
+            this.browseImageButton.Click += new System.EventHandler(this.BrowseImageButton_Click);
+
+            // Image Path Label
+            this.imagePathLabel.AutoSize = true;
+            this.imagePathLabel.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.imagePathLabel.ForeColor = System.Drawing.Color.Gray;
+            this.imagePathLabel.Location = new System.Drawing.Point(170, 285);
+            this.imagePathLabel.Name = "imagePathLabel";
+            this.imagePathLabel.Size = new System.Drawing.Size(150, 20);
+            this.imagePathLabel.TabIndex = 7;
+            this.imagePathLabel.Text = "No image selected";
+
+            // Image Preview Box
+            this.imagePreviewBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.imagePreviewBox.Location = new System.Drawing.Point(420, 80);
+            this.imagePreviewBox.Name = "imagePreviewBox";
+            this.imagePreviewBox.Size = new System.Drawing.Size(200, 230);
+            this.imagePreviewBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.imagePreviewBox.TabIndex = 8;
+            this.imagePreviewBox.TabStop = false;
+
+            // Save Button
+            this.saveButton.BackColor = System.Drawing.Color.FromArgb(76, 175, 80);
+            this.saveButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.saveButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.saveButton.ForeColor = System.Drawing.Color.White;
+            this.saveButton.Location = new System.Drawing.Point(20, 350);
+            this.saveButton.Name = "saveButton";
+            this.saveButton.Size = new System.Drawing.Size(140, 40);
+            this.saveButton.TabIndex = 9;
+            this.saveButton.Text = "Save Product";
+            this.saveButton.UseVisualStyleBackColor = false;
+            this.saveButton.Click += new System.EventHandler(this.SaveButton_Click);
+
+            // Cancel Button
+            this.cancelButton.BackColor = System.Drawing.Color.FromArgb(244, 67, 54);
+            this.cancelButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cancelButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.cancelButton.ForeColor = System.Drawing.Color.White;
+            this.cancelButton.Location = new System.Drawing.Point(180, 350);
+            this.cancelButton.Name = "cancelButton";
+            this.cancelButton.Size = new System.Drawing.Size(140, 40);
+            this.cancelButton.TabIndex = 10;
+            this.cancelButton.Text = "Cancel";
+            this.cancelButton.UseVisualStyleBackColor = false;
+            this.cancelButton.Click += new System.EventHandler(this.CancelButton_Click);
+
+            // AddProductForm
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 25F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(245, 245, 248);
+            this.ClientSize = new System.Drawing.Size(650, 420);
+            this.Controls.Add(this.cancelButton);
+            this.Controls.Add(this.saveButton);
+            this.Controls.Add(this.imagePreviewBox);
+            this.Controls.Add(this.imagePathLabel);
+            this.Controls.Add(this.browseImageButton);
+            this.Controls.Add(this.imageLabel);
+            this.Controls.Add(this.productPriceInput);
+            this.Controls.Add(this.productPriceLabel);
+            this.Controls.Add(this.productNameInput);
+            this.Controls.Add(this.productNameLabel);
+            this.Controls.Add(this.titleLabel);
+            this.Name = "AddProductForm";
+            this.Text = "Add Product";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            ((System.ComponentModel.ISupportInitialize)this.imagePreviewBox).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label titleLabel;
+        private System.Windows.Forms.Label productNameLabel;
+        private System.Windows.Forms.TextBox productNameInput;
+        private System.Windows.Forms.Label productPriceLabel;
+        private System.Windows.Forms.TextBox productPriceInput;
+        private System.Windows.Forms.Label imageLabel;
+        private System.Windows.Forms.Button browseImageButton;
+        private System.Windows.Forms.PictureBox imagePreviewBox;
+        private System.Windows.Forms.Label imagePathLabel;
+        private System.Windows.Forms.Button saveButton;
+        private System.Windows.Forms.Button cancelButton;
+    }
+}

@@ -1,0 +1,73 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace StarBuko
+{
+    [ToolboxItem(true)]
+    public partial class CustomControl1 : UserControl
+    {
+        private Image _productImage;
+        private string _productName = "Product Name";
+        private decimal _price = 0m;
+
+        public CustomControl1()
+        {
+            InitializeComponent();
+            
+            // Set border style and background color
+            this.BorderStyle = BorderStyle.FixedSingle;
+            this.BackColor = Color.FromArgb(3, 53, 44);
+        }
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
+        [Browsable(true)]
+        [Category("Product")]
+        public Image ProductImage
+        {
+            get { return _productImage; }
+            set 
+            { 
+                _productImage = value;
+                pictureBox1.Image = value;
+            }
+        }
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
+        [Browsable(true)]
+        [Category("Product")]
+        public string ProductName
+        {
+            get { return _productName; }
+            set 
+            { 
+                _productName = value;
+                productName.Text = value;
+            }
+        }
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
+        [Browsable(true)]
+        [Category("Product")]
+        public decimal Price
+        {
+            get { return _price; }
+            set 
+            { 
+                _price = value;
+                price.Text = $"₱{value:F2}";
+            }
+        }
+
+        protected override void OnPaint(PaintEventArgs pe)
+        {
+            base.OnPaint(pe);
+        }
+    }
+}

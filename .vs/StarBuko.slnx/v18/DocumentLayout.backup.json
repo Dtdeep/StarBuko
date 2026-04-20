@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\cashier_setup_complete.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:cashier_setup_complete.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\cashier_user_setup.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:cashier_user_setup.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\form1_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:form1_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\reset_database.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:reset_database.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\transactionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:transactionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\starbuko.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:starbuko.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\customcontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:customcontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\errors_fixed_summary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:errors_fixed_summary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\build_status.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:build_status.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\form1_corrected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:form1_corrected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|c:\\users\\dumag\\onedrive\\desktop\\repos\\starbuko\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543758A9-7C41-B392-41F0-EAE4F6F90C06}|StarBuko.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAALgBAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T12:26:48.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwGwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:56:53.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T03:04:59.891Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CASHIER_USER_SETUP.md",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CASHIER_USER_SETUP.md",
+              "RelativeDocumentMoniker": "CASHIER_USER_SETUP.md",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CASHIER_USER_SETUP.md",
+              "RelativeToolTip": "CASHIER_USER_SETUP.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-20T00:37:31.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddProductForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\AddProductForm.cs",
+              "RelativeDocumentMoniker": "AddProductForm.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\AddProductForm.cs [Design]",
+              "RelativeToolTip": "AddProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:39:43.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1_New.cs",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1_New.cs",
+              "RelativeDocumentMoniker": "Form1_New.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1_New.cs",
+              "RelativeToolTip": "Form1_New.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T02:57:01.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RESET_DATABASE.sql",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\RESET_DATABASE.sql",
+              "RelativeDocumentMoniker": "RESET_DATABASE.sql",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\RESET_DATABASE.sql",
+              "RelativeToolTip": "RESET_DATABASE.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-19T13:19:47.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CASHIER_SETUP_COMPLETE.md",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CASHIER_SETUP_COMPLETE.md",
+              "RelativeDocumentMoniker": "CASHIER_SETUP_COMPLETE.md",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CASHIER_SETUP_COMPLETE.md",
+              "RelativeToolTip": "CASHIER_SETUP_COMPLETE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-20T00:39:11.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1_Corrected.cs",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1_Corrected.cs",
+              "RelativeDocumentMoniker": "Form1_Corrected.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\Form1_Corrected.cs",
+              "RelativeToolTip": "Form1_Corrected.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T02:45:22.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BUILD_STATUS.md",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\BUILD_STATUS.md",
+              "RelativeDocumentMoniker": "BUILD_STATUS.md",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\BUILD_STATUS.md",
+              "RelativeToolTip": "BUILD_STATUS.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-20T02:45:09.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ERRORS_FIXED_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\ERRORS_FIXED_SUMMARY.md",
+              "RelativeDocumentMoniker": "ERRORS_FIXED_SUMMARY.md",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\ERRORS_FIXED_SUMMARY.md",
+              "RelativeToolTip": "ERRORS_FIXED_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-20T02:45:00.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StarBuko.csproj",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
+              "RelativeDocumentMoniker": "StarBuko.csproj",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\StarBuko.csproj",
+              "RelativeToolTip": "StarBuko.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T12:47:28.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransactionItem.cs",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\TransactionItem.cs",
+              "RelativeDocumentMoniker": "TransactionItem.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\TransactionItem.cs",
+              "RelativeToolTip": "TransactionItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:19:45.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomControl1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CustomControl1.cs",
+              "RelativeDocumentMoniker": "CustomControl1.cs",
+              "ToolTip": "C:\\Users\\dumag\\OneDrive\\Desktop\\repos\\StarBuko\\CustomControl1.cs [Design]",
+              "RelativeToolTip": "CustomControl1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:31:12.843Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

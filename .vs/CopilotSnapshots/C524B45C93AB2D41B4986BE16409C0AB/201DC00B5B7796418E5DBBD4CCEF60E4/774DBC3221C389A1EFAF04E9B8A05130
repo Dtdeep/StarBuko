@@ -1,0 +1,242 @@
+﻿namespace StarBuko
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            panel1 = new Panel();
+            dataGridView1 = new DataGridView();
+            productNameCol = new DataGridViewTextBoxColumn();
+            qtyCol = new DataGridViewTextBoxColumn();
+            priceCol = new DataGridViewTextBoxColumn();
+            totalPriceCol = new DataGridViewTextBoxColumn();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            amountTenderedInput = new TextBox();
+            totalAmountPriceNumber = new Label();
+            changePriceNumber = new Label();
+            addNewTransactionBtn = new Button();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.BackColor = Color.FromArgb(3, 53, 44);
+            label1.Font = new Font("Segoe UI", 32F, FontStyle.Bold);
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(22, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(400, 85);
+            label1.TabIndex = 0;
+            label1.Text = "StarBuko";
+            label1.TextAlign = ContentAlignment.MiddleLeft;
+            label1.Click += label1_Click;
+            // 
+            // panel1
+            // 
+            panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+            panel1.AutoScroll = true;
+            panel1.BackColor = Color.FromArgb(15, 70, 60);
+            panel1.Location = new Point(22, 97);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(627, 617);
+            panel1.TabIndex = 1;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { productNameCol, qtyCol, priceCol, totalPriceCol });
+            dataGridView1.Location = new Point(687, 97);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersVisible = false;
+            dataGridView1.RowHeadersWidth = 62;
+            dataGridView1.Size = new Size(834, 709);
+            dataGridView1.TabIndex = 2;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            // 
+            // productNameCol
+            // 
+            productNameCol.HeaderText = "Product Name";
+            productNameCol.MinimumWidth = 8;
+            productNameCol.Name = "productNameCol";
+            productNameCol.Width = 417;
+            // 
+            // qtyCol
+            // 
+            qtyCol.HeaderText = "Qty";
+            qtyCol.MinimumWidth = 8;
+            qtyCol.Name = "qtyCol";
+            qtyCol.Width = 125;
+            // 
+            // priceCol
+            // 
+            priceCol.HeaderText = "Price";
+            priceCol.MinimumWidth = 8;
+            priceCol.Name = "priceCol";
+            priceCol.Width = 146;
+            // 
+            // totalPriceCol
+            // 
+            totalPriceCol.HeaderText = "Total Price";
+            totalPriceCol.MinimumWidth = 8;
+            totalPriceCol.Name = "totalPriceCol";
+            totalPriceCol.Width = 146;
+            // 
+            // label2
+            // 
+            label2.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(3, 53, 44);
+            label2.Location = new Point(855, 899);
+            label2.Name = "label2";
+            label2.Size = new Size(181, 28);
+            label2.TabIndex = 3;
+            label2.Text = "Amount Tendered";
+            // 
+            // label3
+            // 
+            label3.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            label3.AutoSize = true;
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label3.ForeColor = Color.FromArgb(3, 53, 44);
+            label3.Location = new Point(855, 844);
+            label3.Name = "label3";
+            label3.Size = new Size(141, 28);
+            label3.TabIndex = 3;
+            label3.Text = "Total Amount";
+            // 
+            // label4
+            // 
+            label4.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label4.ForeColor = Color.FromArgb(3, 53, 44);
+            label4.Location = new Point(855, 943);
+            label4.Name = "label4";
+            label4.Size = new Size(82, 28);
+            label4.TabIndex = 4;
+            label4.Text = "Change";
+            // 
+            // amountTenderedInput
+            // 
+            amountTenderedInput.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            amountTenderedInput.Location = new Point(1083, 899);
+            amountTenderedInput.Name = "amountTenderedInput";
+            amountTenderedInput.Size = new Size(477, 31);
+            amountTenderedInput.TabIndex = 5;
+            // 
+            // totalAmountPriceNumber
+            // 
+            totalAmountPriceNumber.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            totalAmountPriceNumber.AutoSize = true;
+            totalAmountPriceNumber.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            totalAmountPriceNumber.ForeColor = Color.FromArgb(76, 175, 80);
+            totalAmountPriceNumber.Location = new Point(1454, 844);
+            totalAmountPriceNumber.Name = "totalAmountPriceNumber";
+            totalAmountPriceNumber.Size = new Size(106, 38);
+            totalAmountPriceNumber.TabIndex = 6;
+            totalAmountPriceNumber.Text = "P00.00";
+            // 
+            // changePriceNumber
+            // 
+            changePriceNumber.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            changePriceNumber.AutoSize = true;
+            changePriceNumber.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            changePriceNumber.ForeColor = Color.FromArgb(76, 175, 80);
+            changePriceNumber.Location = new Point(1454, 943);
+            changePriceNumber.Name = "changePriceNumber";
+            changePriceNumber.Size = new Size(106, 38);
+            changePriceNumber.TabIndex = 7;
+            changePriceNumber.Text = "P00.00";
+            // 
+            // addNewTransactionBtn
+            // 
+            addNewTransactionBtn.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            addNewTransactionBtn.BackColor = Color.FromArgb(76, 175, 80);
+            addNewTransactionBtn.FlatAppearance.BorderSize = 0;
+            addNewTransactionBtn.FlatStyle = FlatStyle.Flat;
+            addNewTransactionBtn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            addNewTransactionBtn.ForeColor = Color.White;
+            addNewTransactionBtn.Location = new Point(419, 758);
+            addNewTransactionBtn.Name = "addNewTransactionBtn";
+            addNewTransactionBtn.Size = new Size(230, 34);
+            addNewTransactionBtn.TabIndex = 8;
+            addNewTransactionBtn.Text = "Add New Transaction";
+            addNewTransactionBtn.UseVisualStyleBackColor = false;
+            addNewTransactionBtn.Click += AddNewTransactionBtn_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.LightGreen;
+            ClientSize = new Size(1574, 1018);
+            Controls.Add(addNewTransactionBtn);
+            Controls.Add(changePriceNumber);
+            Controls.Add(totalAmountPriceNumber);
+            Controls.Add(amountTenderedInput);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(dataGridView1);
+            Controls.Add(panel1);
+            Controls.Add(label1);
+            Name = "Form1";
+            Text = "StarBuko - POS System";
+            Load += Form1_Load;
+            panel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Panel panel1;
+        private DataGridView dataGridView1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private TextBox amountTenderedInput;
+        private Label totalAmountPriceNumber;
+        private Label changePriceNumber;
+        private DataGridViewTextBoxColumn productNameCol;
+        private DataGridViewTextBoxColumn qtyCol;
+        private DataGridViewTextBoxColumn priceCol;
+        private DataGridViewTextBoxColumn totalPriceCol;
+        private Button addNewTransactionBtn;
+    }
+}

@@ -1,0 +1,175 @@
+﻿namespace StarBuko
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+            LoadProductImages();
+            SubscribeToProductClicks();
+            SubscribeToAmountTenderedInput();
+            SubscribeToAddNewTransactionButton();
+        }
+
+        private void SubscribeToProductClicks()
+        {
+            customControl11.ProductClicked += (s, e) => AddProductToGrid(customControl11);
+            customControl12.ProductClicked += (s, e) => AddProductToGrid(customControl12);
+            customControl13.ProductClicked += (s, e) => AddProductToGrid(customControl13);
+            customControl14.ProductClicked += (s, e) => AddProductToGrid(customControl14);
+            customControl15.ProductClicked += (s, e) => AddProductToGrid(customControl15);
+            customControl16.ProductClicked += (s, e) => AddProductToGrid(customControl16);
+            customControl17.ProductClicked += (s, e) => AddProductToGrid(customControl17);
+            customControl18.ProductClicked += (s, e) => AddProductToGrid(customControl18);
+        }
+
+        private void SubscribeToAmountTenderedInput()
+        {
+            amountTenderedInput.TextChanged += AmountTenderedInput_TextChanged;
+        }
+
+        private void SubscribeToAddNewTransactionButton()
+        {
+            addNewTransactionBtn.Click += AddNewTransactionBtn_Click;
+        }
+
+        private void AmountTenderedInput_TextChanged(object sender, EventArgs e)
+        {
+            CalculateChange();
+        }
+
+        private void AddNewTransactionBtn_Click(object sender, EventArgs e)
+        {
+            NewTransaction();
+        }
+
+        private void NewTransaction()
+        {
+            // Clear data grid
+            dataGridView1.Rows.Clear();
+
+            // Reset total amount
+            totalAmountPriceNumber.Text = "P0.00";
+
+            // Clear amount tendered
+            amountTenderedInput.Clear();
+
+            // Reset change
+            changePriceNumber.Text = "P0.00";
+        }
+
+        private void CalculateChange()
+        {
+            // Get total amount (remove P symbol and parse)
+            string totalText = totalAmountPriceNumber.Text.Replace("P", "").Trim();
+            string amountText = amountTenderedInput.Text.Trim();
+
+            if (decimal.TryParse(totalText, out decimal totalAmount) && decimal.TryParse(amountText, out decimal amountTendered))
+            {
+                decimal change = amountTendered - totalAmount;
+                changePriceNumber.Text = $"P{change:F2}";
+            }
+            else
+            {
+                changePriceNumber.Text = "P0.00";
+            }
+        }
+
+        private void AddProductToGrid(CustomControl1 product)
+        {
+            string productName = product.ProductName;
+            decimal price = product.Price;
+
+            // Check if product already exists in grid
+            bool found = false;
+            foreach (DataGridViewRow row in dataGridView1.Rows)
+            {
+                if (row.Cells[0].Value != null && row.Cells[0].Value.ToString() == productName)
+                {
+                    // Increment quantity
+                    int qty = int.Parse(row.Cells[1].Value.ToString());
+                    qty++;
+                    row.Cells[1].Value = qty;
+
+                    // Update total price
+                    decimal totalPrice = qty * price;
+                    row.Cells[3].Value = totalPrice.ToString("F2");
+
+                    found = true;
+                    break;
+                }
+            }
+
+            // If product not found, add new row
+            if (!found)
+            {
+                dataGridView1.Rows.Add(productName, 1, price.ToString("F2"), price.ToString("F2"));
+            }
+
+            UpdateTotalAmount();
+        }
+
+        private void UpdateTotalAmount()
+        {
+            decimal total = 0;
+            foreach (DataGridViewRow row in dataGridView1.Rows)
+            {
+                if (row.Cells[3].Value != null && decimal.TryParse(row.Cells[3].Value.ToString(), out decimal totalPrice))
+                {
+                    total += totalPrice;
+                }
+            }
+            totalAmountPriceNumber.Text = $"P{total:F2}";
+        }
+
+        private void LoadProductImages()
+        {
+            string basePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "..", "images");
+            string basePathNormalized = Path.GetFullPath(basePath);
+
+            customControl11.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "chocolate_chip.jpg"));
+            customControl11.Price = 180;
+
+            customControl12.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "dark_caramel_frappucino.jpg"));
+            customControl12.Price = 150;
+
+            customControl13.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "dragon_drink.jpeg"));
+            customControl13.Price = 165;
+
+            customControl14.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "matcha_latte.jpeg"));
+            customControl14.Price = 160;
+
+            customControl15.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "pink_drink.jpeg"));
+            customControl15.Price = 170;
+
+            customControl16.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "strawberries_cream.jpg"));
+            customControl16.Price = 175;
+
+            customControl17.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "strawberry_acai.jpeg"));
+            customControl17.Price = 170;
+
+            customControl18.ProductImage = Image.FromFile(Path.Combine(basePathNormalized, "xoxo_frappucino.jpeg"));
+            customControl18.Price = 180;
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void customControl14_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

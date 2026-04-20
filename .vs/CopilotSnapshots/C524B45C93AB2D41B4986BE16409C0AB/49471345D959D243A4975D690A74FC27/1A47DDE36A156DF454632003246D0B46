@@ -1,0 +1,87 @@
+﻿namespace StarBuko
+{
+    partial class CustomControl1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            productName = new Label();
+            price = new Label();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
+            // 
+            // productName
+            // 
+            productName.AutoSize = true;
+            productName.Location = new Point(326, 55);
+            productName.Name = "productName";
+            productName.Size = new Size(126, 25);
+            productName.TabIndex = 0;
+            productName.Text = "Product Name";
+            productName.ForeColor = Color.White;
+            // 
+            // price
+            // 
+            price.AutoSize = true;
+            price.Location = new Point(326, 142);
+            price.Name = "price";
+            price.Size = new Size(60, 25);
+            price.TabIndex = 1;
+            price.Text = "₱0.00";
+            price.ForeColor = Color.White;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(42, 27);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(168, 175);
+            pictureBox1.TabIndex = 2;
+            pictureBox1.TabStop = false;
+            // 
+            // CustomControl1
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(3, 53, 44);
+            BorderStyle = BorderStyle.FixedSingle;
+            Controls.Add(pictureBox1);
+            Controls.Add(price);
+            Controls.Add(productName);
+            Name = "CustomControl1";
+            Size = new Size(534, 221);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label productName;
+        private Label price;
+        private PictureBox pictureBox1;
+    }
+}

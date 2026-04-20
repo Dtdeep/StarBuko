@@ -1,0 +1,88 @@
+﻿namespace StarBuko
+{
+    partial class CustomControl1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            productName = new Label();
+            price = new Label();
+            pictureBox1 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
+            // 
+            // productName
+            // 
+            productName.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            productName.ForeColor = Color.White;
+            productName.Location = new Point(225, 25);
+            productName.Name = "productName";
+            productName.Size = new Size(290, 60);
+            productName.TabIndex = 0;
+            productName.Text = "Product Name";
+            // 
+            // price
+            // 
+            price.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            price.ForeColor = Color.FromArgb(76, 175, 80);
+            price.Location = new Point(225, 140);
+            price.Name = "price";
+            price.Size = new Size(290, 40);
+            price.TabIndex = 1;
+            price.Text = "₱0.00";
+            price.TextAlign = ContentAlignment.BottomLeft;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(15, 15);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(200, 190);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 2;
+            pictureBox1.TabStop = false;
+            // 
+            // CustomControl1
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(3, 53, 44);
+            BorderStyle = BorderStyle.FixedSingle;
+            Controls.Add(price);
+            Controls.Add(productName);
+            Controls.Add(pictureBox1);
+            Name = "CustomControl1";
+            Size = new Size(530, 220);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Label productName;
+        private Label price;
+        private PictureBox pictureBox1;
+    }
+}

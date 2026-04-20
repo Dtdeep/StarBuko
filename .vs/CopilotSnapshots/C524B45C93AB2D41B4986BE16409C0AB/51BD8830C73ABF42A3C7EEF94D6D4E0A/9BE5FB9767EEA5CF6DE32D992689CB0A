@@ -1,0 +1,324 @@
+﻿namespace StarBuko
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            panel1 = new Panel();
+            customControl18 = new CustomControl1();
+            customControl17 = new CustomControl1();
+            customControl16 = new CustomControl1();
+            customControl15 = new CustomControl1();
+            customControl14 = new CustomControl1();
+            customControl13 = new CustomControl1();
+            customControl12 = new CustomControl1();
+            customControl11 = new CustomControl1();
+            dataGridView1 = new DataGridView();
+            productNameCol = new DataGridViewTextBoxColumn();
+            qtyCol = new DataGridViewTextBoxColumn();
+            priceCol = new DataGridViewTextBoxColumn();
+            totalPriceCol = new DataGridViewTextBoxColumn();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            amountTenderedInput = new TextBox();
+            totalAmountPriceNumber = new Label();
+            changePriceNumber = new Label();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(22, 18);
+            label1.Name = "label1";
+            label1.Size = new Size(82, 25);
+            label1.TabIndex = 0;
+            label1.Text = "StarBuko";
+            label1.Click += label1_Click;
+            // 
+            // panel1
+            // 
+            panel1.Controls.Add(customControl18);
+            panel1.Controls.Add(customControl17);
+            panel1.Controls.Add(customControl16);
+            panel1.Controls.Add(customControl15);
+            panel1.Controls.Add(customControl14);
+            panel1.Controls.Add(customControl13);
+            panel1.Controls.Add(customControl12);
+            panel1.Controls.Add(customControl11);
+            panel1.Location = new Point(22, 97);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(627, 617);
+            panel1.TabIndex = 1;
+            // 
+            // customControl18
+            // 
+            customControl18.BackColor = Color.FromArgb(3, 53, 44);
+            customControl18.BorderStyle = BorderStyle.FixedSingle;
+            customControl18.Location = new Point(312, 429);
+            customControl18.MinimumSize = new Size(250, 100);
+            customControl18.Name = "customControl18";
+            customControl18.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl18.ProductImage = null;
+            customControl18.ProductName = "pink_drink";
+            customControl18.Size = new Size(301, 134);
+            customControl18.TabIndex = 7;
+            // 
+            // customControl17
+            // 
+            customControl17.BackColor = Color.FromArgb(3, 53, 44);
+            customControl17.BorderStyle = BorderStyle.FixedSingle;
+            customControl17.Location = new Point(7, 429);
+            customControl17.MinimumSize = new Size(250, 100);
+            customControl17.Name = "customControl17";
+            customControl17.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl17.ProductImage = null;
+            customControl17.ProductName = "matcha_latte";
+            customControl17.Size = new Size(301, 134);
+            customControl17.TabIndex = 6;
+            // 
+            // customControl16
+            // 
+            customControl16.BackColor = Color.FromArgb(3, 53, 44);
+            customControl16.BorderStyle = BorderStyle.FixedSingle;
+            customControl16.Location = new Point(312, 289);
+            customControl16.MinimumSize = new Size(250, 100);
+            customControl16.Name = "customControl16";
+            customControl16.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl16.ProductImage = null;
+            customControl16.ProductName = "dragon_drink";
+            customControl16.Size = new Size(301, 134);
+            customControl16.TabIndex = 5;
+            // 
+            // customControl15
+            // 
+            customControl15.BackColor = Color.FromArgb(3, 53, 44);
+            customControl15.BorderStyle = BorderStyle.FixedSingle;
+            customControl15.Location = new Point(7, 289);
+            customControl15.MinimumSize = new Size(250, 100);
+            customControl15.Name = "customControl15";
+            customControl15.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl15.ProductImage = null;
+            customControl15.ProductName = "xoxo_frappucino";
+            customControl15.Size = new Size(301, 134);
+            customControl15.TabIndex = 4;
+            // 
+            // customControl14
+            // 
+            customControl14.BackColor = Color.FromArgb(3, 53, 44);
+            customControl14.BorderStyle = BorderStyle.FixedSingle;
+            customControl14.Location = new Point(311, 150);
+            customControl14.MinimumSize = new Size(250, 100);
+            customControl14.Name = "customControl14";
+            customControl14.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl14.ProductImage = null;
+            customControl14.ProductName = "strawberry_acai";
+            customControl14.Size = new Size(301, 134);
+            customControl14.TabIndex = 3;
+            customControl14.Load += customControl14_Load;
+            // 
+            // customControl13
+            // 
+            customControl13.BackColor = Color.FromArgb(3, 53, 44);
+            customControl13.BorderStyle = BorderStyle.FixedSingle;
+            customControl13.Location = new Point(7, 149);
+            customControl13.MinimumSize = new Size(250, 100);
+            customControl13.Name = "customControl13";
+            customControl13.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl13.ProductImage = null;
+            customControl13.ProductName = "pink_drink";
+            customControl13.Size = new Size(301, 134);
+            customControl13.TabIndex = 2;
+            // 
+            // customControl12
+            // 
+            customControl12.BackColor = Color.FromArgb(3, 53, 44);
+            customControl12.BorderStyle = BorderStyle.FixedSingle;
+            customControl12.Location = new Point(311, 11);
+            customControl12.MinimumSize = new Size(250, 100);
+            customControl12.Name = "customControl12";
+            customControl12.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl12.ProductImage = null;
+            customControl12.ProductName = "matcha_latte";
+            customControl12.Size = new Size(301, 134);
+            customControl12.TabIndex = 1;
+            // 
+            // customControl11
+            // 
+            customControl11.BackColor = Color.FromArgb(3, 53, 44);
+            customControl11.BorderStyle = BorderStyle.FixedSingle;
+            customControl11.Location = new Point(7, 9);
+            customControl11.MinimumSize = new Size(250, 100);
+            customControl11.Name = "customControl11";
+            customControl11.Price = new decimal(new int[] { 0, 0, 0, 0 });
+            customControl11.ProductImage = null;
+            customControl11.ProductName = "dragon_drink";
+            customControl11.Size = new Size(301, 134);
+            customControl11.TabIndex = 0;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { productNameCol, qtyCol, priceCol, totalPriceCol });
+            dataGridView1.Location = new Point(687, 97);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersVisible = false;
+            dataGridView1.RowHeadersWidth = 62;
+            dataGridView1.Size = new Size(834, 709);
+            dataGridView1.TabIndex = 2;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            // 
+            // productNameCol
+            // 
+            productNameCol.HeaderText = "Product Name";
+            productNameCol.MinimumWidth = 8;
+            productNameCol.Name = "productNameCol";
+            productNameCol.Width = 417;
+            // 
+            // qtyCol
+            // 
+            qtyCol.HeaderText = "Qty";
+            qtyCol.MinimumWidth = 8;
+            qtyCol.Name = "qtyCol";
+            qtyCol.Width = 125;
+            // 
+            // priceCol
+            // 
+            priceCol.HeaderText = "Price";
+            priceCol.MinimumWidth = 8;
+            priceCol.Name = "priceCol";
+            priceCol.Width = 146;
+            // 
+            // totalPriceCol
+            // 
+            totalPriceCol.HeaderText = "Total Price";
+            totalPriceCol.MinimumWidth = 8;
+            totalPriceCol.Name = "totalPriceCol";
+            totalPriceCol.Width = 146;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(855, 916);
+            label2.Name = "label2";
+            label2.Size = new Size(154, 25);
+            label2.TabIndex = 3;
+            label2.Text = "Amount Tendered";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(855, 861);
+            label3.Name = "label3";
+            label3.Size = new Size(119, 25);
+            label3.TabIndex = 3;
+            label3.Text = "Total Amount";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(855, 960);
+            label4.Name = "label4";
+            label4.Size = new Size(72, 25);
+            label4.TabIndex = 4;
+            label4.Text = "Change";
+            // 
+            // amountTenderedInput
+            // 
+            amountTenderedInput.Location = new Point(1044, 910);
+            amountTenderedInput.Name = "amountTenderedInput";
+            amountTenderedInput.Size = new Size(477, 31);
+            amountTenderedInput.TabIndex = 5;
+            // 
+            // totalAmountPriceNumber
+            // 
+            totalAmountPriceNumber.AutoSize = true;
+            totalAmountPriceNumber.Location = new Point(1454, 861);
+            totalAmountPriceNumber.Name = "totalAmountPriceNumber";
+            totalAmountPriceNumber.Size = new Size(67, 25);
+            totalAmountPriceNumber.TabIndex = 6;
+            totalAmountPriceNumber.Text = "₱00.00";
+            // 
+            // changePriceNumber
+            // 
+            changePriceNumber.AutoSize = true;
+            changePriceNumber.Location = new Point(1454, 960);
+            changePriceNumber.Name = "changePriceNumber";
+            changePriceNumber.Size = new Size(67, 25);
+            changePriceNumber.TabIndex = 7;
+            changePriceNumber.Text = "₱00.00";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1574, 1018);
+            Controls.Add(changePriceNumber);
+            Controls.Add(totalAmountPriceNumber);
+            Controls.Add(amountTenderedInput);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(dataGridView1);
+            Controls.Add(panel1);
+            Controls.Add(label1);
+            Name = "Form1";
+            Text = "Form1";
+            panel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Panel panel1;
+        private DataGridView dataGridView1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private TextBox amountTenderedInput;
+        private Label totalAmountPriceNumber;
+        private Label changePriceNumber;
+        private CustomControl1 customControl15;
+        private CustomControl1 customControl14;
+        private CustomControl1 customControl13;
+        private CustomControl1 customControl12;
+        private CustomControl1 customControl11;
+        private CustomControl1 customControl18;
+        private CustomControl1 customControl17;
+        private CustomControl1 customControl16;
+        private DataGridViewTextBoxColumn productNameCol;
+        private DataGridViewTextBoxColumn qtyCol;
+        private DataGridViewTextBoxColumn priceCol;
+        private DataGridViewTextBoxColumn totalPriceCol;
+    }
+}
