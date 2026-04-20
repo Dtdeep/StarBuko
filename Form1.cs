@@ -257,7 +257,7 @@ namespace StarBuko
 
                     try
                     {
-                        using (var receiptPreview = new ReceiptPreviewForm())
+                        using (var receiptPreview = new ReceiptPreviewForm(transaction, currentUser, products))
                         {
                             receiptPreview.ShowDialog(this);
                         }
@@ -454,6 +454,13 @@ namespace StarBuko
                     Application.Exit();
                 }
             }
+        }
+
+        private void GenerateReportBtn_Click(object sender, EventArgs e)
+        {
+            var transactions = transactionRepository.GetAllTransactions();
+            using var reportForm = new TransactionReportForm(transactions);
+            reportForm.ShowDialog(this);
         }
     }
 }

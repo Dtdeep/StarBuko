@@ -47,6 +47,7 @@
             addNewTransactionBtn = new Button();
             addProductBtn = new Button();
             logoutBtn = new Button();
+            generateReportBtn = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -255,12 +256,29 @@
             logoutBtn.UseVisualStyleBackColor = false;
             logoutBtn.Click += LogoutBtn_Click;
             // 
+            // generateReportBtn
+            // 
+            generateReportBtn.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            generateReportBtn.BackColor = Color.FromArgb(3, 53, 44);
+            generateReportBtn.FlatAppearance.BorderSize = 0;
+            generateReportBtn.FlatStyle = FlatStyle.Flat;
+            generateReportBtn.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            generateReportBtn.ForeColor = Color.White;
+            generateReportBtn.Location = new Point(1200, 20);
+            generateReportBtn.Name = "generateReportBtn";
+            generateReportBtn.Size = new Size(169, 40);
+            generateReportBtn.TabIndex = 11;
+            generateReportBtn.Text = "Generate Report";
+            generateReportBtn.UseVisualStyleBackColor = false;
+            generateReportBtn.Click += GenerateReportBtn_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(245, 245, 248);
             ClientSize = new Size(1574, 1018);
+            Controls.Add(generateReportBtn);
             Controls.Add(logoutBtn);
             Controls.Add(addProductBtn);
             Controls.Add(addNewTransactionBtn);
@@ -299,5 +317,6 @@
         private Button addNewTransactionBtn;
         private Button addProductBtn;
         private Button logoutBtn;
+        private Button generateReportBtn;
     }
 }

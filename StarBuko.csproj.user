@@ -19,5 +19,8 @@
     <Compile Update="ReceiptPreviewForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="TransactionReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

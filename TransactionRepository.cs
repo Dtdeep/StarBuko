@@ -24,6 +24,7 @@ namespace StarBuko
                     cmd.Parameters.AddWithValue("@changeAmount", transaction.ChangeAmount);
 
                     int transactionId = Convert.ToInt32(cmd.ExecuteScalar());
+                    transaction.TransactionId = transactionId;
 
                     // Insert transaction items
                     foreach (var item in transaction.Items)
@@ -50,6 +51,39 @@ namespace StarBuko
                 MessageBox.Show($"Save Transaction Error: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
+        }
+
+        public List<Transaction> GetAllTransactions()
+        {
+            List<Transaction> transactions = new List<Transaction>();
+
+            try
+            {
+                using (MySqlConnection conn = DatabaseConnection.GetConnection())
+                {
+                    conn.Open();
+
+                    string query = "SELECT transaction_id, transaction_date, total_amount FROM transactions ORDER BY transaction_date DESC";
+                    using MySqlCommand cmd = new MySqlCommand(query, conn);
+                    using MySqlDataReader reader = cmd.ExecuteReader();
+
+                    while (reader.Read())
+                    {
+                        transactions.Add(new Transaction
+                        {
+                            TransactionId = reader.GetInt32("transaction_id"),
+                            TransactionDate = reader.GetDateTime("transaction_date"),
+                            TotalAmount = reader.GetDecimal("total_amount")
+                        });
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Load Report Error: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
+            return transactions;
         }
     }
 }
